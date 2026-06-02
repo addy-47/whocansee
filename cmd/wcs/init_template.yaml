@@ -1,0 +1,31 @@
+schema_version: 1
+products:
+  # NAME: unique product identifier (required)
+  # VENDOR: company or project name
+  # PRODUCT_TYPE: free-text category (e.g. "EDR", "Monitoring", "HIDS")
+  # SERVICES: systemd unit names (without .service suffix)
+  # PROCESSES: comm values from /proc/PID/comm
+  # PACKAGES: dpkg package names
+  # CAPABILITIES: one or more from the valid list below
+  #   process_execution   - Can see what processes/commands are run
+  #   screen_capture      - Can capture screenshots
+  #   screen_recording    - Can record screen activity
+  #   key_logging         - Can log keystrokes
+  #   file_access         - Can monitor file reads/writes/execution
+  #   network_monitoring  - Can observe network connections
+  #   usb_monitoring      - Can detect USB device insertion
+  #   audio_capture       - Can record audio
+  #   clipboard_monitoring - Can read clipboard contents
+  #   ai_tracking         - Can monitor AI/LLM usage
+  # EVIDENCE_URL: documentation or product page URL
+  #
+  # Example - uncomment and edit to define your own product:
+  #
+  # - name: "My Custom Tool"
+  #   vendor: "MyCompany"
+  #   product_type: "Monitoring"
+  #   services: ["my-tool-agent"]
+  #   processes: ["my-tool-agent"]
+  #   packages: ["my-tool-package"]
+  #   capabilities: ["process_execution", "file_access"]
+  #   evidence_url: "https://docs.mycompany.com/agent"

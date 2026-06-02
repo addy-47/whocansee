@@ -1,0 +1,208 @@
+schema_version: 1
+products:
+  - name: "CrowdStrike Falcon"
+    vendor: "CrowdStrike"
+    product_type: "EDR"
+    services: ["falcon-sensor"]
+    processes: ["falcon-sensor"]
+    packages: ["falcon-sensor"]
+    capabilities: ["process_execution", "file_access", "network_monitoring", "usb_monitoring"]
+    evidence_url: "https://www.crowdstrike.com/products/security-solutions/falcon-endpoint-protection/"
+
+  - name: "Osquery"
+    vendor: "osquery"
+    product_type: "Endpoint Visibility"
+    services: ["osqueryd"]
+    processes: ["osqueryd"]
+    packages: ["osquery"]
+    capabilities: ["process_execution", "file_access", "network_monitoring", "usb_monitoring"]
+    evidence_url: "https://osquery.io/"
+
+  - name: "Zabbix Agent"
+    vendor: "Zabbix"
+    product_type: "Monitoring"
+    services: ["zabbix-agent", "zabbix-agent2"]
+    processes: ["zabbix_agentd"]
+    packages: ["zabbix-agent"]
+    capabilities: ["process_execution", "file_access", "network_monitoring"]
+    evidence_url: "https://www.zabbix.com/documentation/current/en/manual/concepts/agent"
+
+  - name: "Datadog Agent"
+    vendor: "Datadog"
+    product_type: "Monitoring"
+    services: ["datadog-agent"]
+    processes: ["datadog-agent"]
+    packages: ["datadog-agent"]
+    capabilities: ["process_execution", "file_access", "network_monitoring"]
+    evidence_url: "https://docs.datadoghq.com/agent/"
+
+  - name: "New Relic Infrastructure Agent"
+    vendor: "New Relic"
+    product_type: "APM"
+    services: ["newrelic-infra"]
+    processes: ["newrelic-infra"]
+    packages: ["newrelic-infra"]
+    capabilities: ["process_execution", "file_access", "network_monitoring"]
+    evidence_url: "https://docs.newrelic.com/docs/infrastructure/install-infrastructure-agent/"
+
+  - name: "Telegraf"
+    vendor: "InfluxData"
+    product_type: "Metrics Collection"
+    services: ["telegraf"]
+    processes: ["telegraf"]
+    packages: ["telegraf"]
+    capabilities: ["process_execution", "file_access", "network_monitoring"]
+    evidence_url: "https://docs.influxdata.com/telegraf/"
+
+  - name: "Falco"
+    vendor: "The Falco Authors"
+    product_type: "Runtime Security"
+    services: ["falco"]
+    processes: ["falco"]
+    packages: ["falco"]
+    capabilities: ["process_execution", "file_access", "network_monitoring"]
+    evidence_url: "https://falco.org/docs/"
+
+  - name: "Wazuh Agent"
+    vendor: "Wazuh"
+    product_type: "SIEM / XDR"
+    services: ["wazuh-agent"]
+    processes: ["ossec-agentd"]
+    packages: ["wazuh-agent"]
+    capabilities: ["process_execution", "file_access", "network_monitoring"]
+    evidence_url: "https://documentation.wazuh.com/current/installation-guide/wazuh-agent/"
+
+  - name: "Elastic Agent"
+    vendor: "Elastic"
+    product_type: "SIEM / Endpoint Security"
+    services: ["elastic-agent"]
+    processes: ["elastic-agent"]
+    packages: ["elastic-agent"]
+    capabilities: ["process_execution", "file_access", "network_monitoring", "usb_monitoring"]
+    evidence_url: "https://www.elastic.co/guide/en/fleet/current/elastic-agent-installation.html"
+
+  - name: "Auditd"
+    vendor: "Linux Kernel"
+    product_type: "Linux Audit Framework"
+    services: ["auditd"]
+    processes: ["auditd"]
+    packages: ["auditd"]
+    capabilities: ["process_execution", "file_access"]
+    evidence_url: "https://linux.die.net/man/8/auditd"
+
+  - name: "Prometheus Node Exporter"
+    vendor: "Prometheus"
+    product_type: "Metrics Collection"
+    services: ["prometheus-node-exporter"]
+    processes: ["prometheus-node-exporter"]
+    packages: ["prometheus-node-exporter"]
+    capabilities: ["process_execution", "file_access", "network_monitoring"]
+    evidence_url: "https://prometheus.io/docs/guides/node-exporter/"
+
+  - name: "Collectd"
+    vendor: "collectd"
+    product_type: "Metrics Collection"
+    services: ["collectd"]
+    processes: ["collectd"]
+    packages: ["collectd"]
+    capabilities: ["process_execution", "file_access", "network_monitoring"]
+    evidence_url: "https://collectd.org/documentation.shtml"
+
+  - name: "Nagios NRPE Agent"
+    vendor: "Nagios"
+    product_type: "Monitoring"
+    services: ["nagios-nrpe-server"]
+    processes: ["nrpe"]
+    packages: ["nagios-nrpe-server"]
+    capabilities: ["process_execution", "file_access"]
+    evidence_url: "https://assets.nagios.com/downloads/nagioscore/docs/nrpe/"
+
+  - name: "Grafana Agent"
+    vendor: "Grafana"
+    product_type: "Observability Pipeline"
+    services: ["grafana-agent-flow"]
+    processes: ["grafana-agent-flow"]
+    packages: ["grafana-agent"]
+    capabilities: ["process_execution", "file_access", "network_monitoring"]
+    evidence_url: "https://grafana.com/docs/agent/latest/"
+
+  - name: "Checkmk Agent"
+    vendor: "Checkmk"
+    product_type: "Monitoring"
+    services: ["checkmk"]
+    processes: ["check_mk_agent"]
+    packages: ["check-mk-agent"]
+    capabilities: ["process_execution", "file_access", "network_monitoring"]
+    evidence_url: "https://docs.checkmk.com/latest/en/agent_linux.html"
+
+  - name: "SentinelOne Agent"
+    vendor: "SentinelOne"
+    product_type: "EDR"
+    services: ["sentinelone"]
+    processes: ["sentinelone"]
+    packages: ["sentinelone"]
+    capabilities: ["process_execution", "file_access", "network_monitoring", "usb_monitoring"]
+    evidence_url: "https://www.sentinelone.com/platform/endpoint-protection/"
+
+  - name: "Sysmon for Linux"
+    vendor: "Microsoft"
+    product_type: "System Monitor"
+    services: ["sysmon"]
+    processes: ["sysmon"]
+    packages: ["sysmonforlinux"]
+    capabilities: ["process_execution", "file_access", "network_monitoring"]
+    evidence_url: "https://github.com/Sysinternals/SysmonForLinux"
+
+  - name: "OSSEC HIDS"
+    vendor: "OSSEC"
+    product_type: "HIDS"
+    services: ["ossec"]
+    processes: ["ossec-agentd"]
+    packages: ["ossec-hids-agent"]
+    capabilities: ["process_execution", "file_access"]
+    evidence_url: "https://www.ossec.net/docs/"
+
+  - name: "FortiClient"
+    vendor: "Fortinet"
+    product_type: "Endpoint Security"
+    services: ["forticlient"]
+    processes: ["forticlient"]
+    packages: ["forticlient"]
+    capabilities: ["process_execution", "file_access", "network_monitoring", "usb_monitoring"]
+    evidence_url: "https://docs.fortinet.com/product/forticlient/"
+
+  - name: "Splunk Universal Forwarder"
+    vendor: "Splunk"
+    product_type: "Log Forwarder"
+    services: ["splunk"]
+    processes: ["splunkd"]
+    packages: ["splunkforwarder"]
+    capabilities: ["process_execution", "file_access", "network_monitoring"]
+    evidence_url: "https://docs.splunk.com/Documentation/Forwarder"
+
+  - name: "Dynatrace OneAgent"
+    vendor: "Dynatrace"
+    product_type: "APM"
+    services: ["oneagent"]
+    processes: ["oneagent"]
+    packages: ["dynatrace-oneagent"]
+    capabilities: ["process_execution", "file_access", "network_monitoring"]
+    evidence_url: "https://www.dynatrace.com/support/help/setup-and-configuration/dynatrace-oneagent/"
+
+  - name: "Tripwire"
+    vendor: "Tripwire"
+    product_type: "File Integrity Monitoring"
+    services: ["tripwire"]
+    processes: ["tripwire"]
+    packages: ["tripwire"]
+    capabilities: ["file_access"]
+    evidence_url: "https://www.tripwire.com/products/tripwire-enterprise"
+
+  - name: "VMware Carbon Black Cloud"
+    vendor: "VMware"
+    product_type: "EDR"
+    services: ["cbagentd"]
+    processes: ["cbagentd"]
+    packages: ["cbagent"]
+    capabilities: ["process_execution", "file_access", "network_monitoring", "usb_monitoring"]
+    evidence_url: "https://docs.vmware.com/en/VMware-Carbon-Black-Cloud/index.html"

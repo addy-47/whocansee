@@ -1,0 +1,27 @@
+# Binary
+/wcs
+wcs.exe
+
+# Go
+vendor/
+*.test
+*.out
+go.work
+go.work.sum
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
